@@ -1,0 +1,31 @@
+{
+  "followers": {
+    "tiktok": {
+      "count": 25300,
+      "on": "2026-12-12"
+    },
+    "instagram": {
+      "count": 9784,
+      "on": "2026-12-12"
+    },
+    "facebook": {
+      "count": 9338,
+      "on": "2026-12-12"
+    },
+    "youtube": {
+      "count": 2310,
+      "on": "2026-12-12"
+    }
+  },
+  "videos": {
+    "on": "2026-12-12",
+    "views": {
+      "pdzkCwy46zo": 128035,
+      "zhS6iWSwMBI": 2700,
+      "SgT5lj4Z6yA": 2554,
+      "gyZ1g5thSKA": 1696,
+      "k2D8VMJFg-U": 1711,
+      "Uw53ZEDVutE": 1012
+    }
+  }
+}
